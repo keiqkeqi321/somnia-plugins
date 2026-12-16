@@ -1,0 +1,8 @@
+{
+  "name": "repro-brief",
+  "version": "1.0.0",
+  "description": "将报错、日志和操作记录整理为可复现的问题报告，区分已验证事实和待确认线索。",
+  "author": {
+    "name": "SomniaGraph"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "somnia-plugins-official",
+  "owner": {
+    "name": "SomniaGraph"
+  },
+  "description": "SomniaGraph 官方插件与第三方精选插件",
+  "plugins": [
+    {
+      "name": "release-notes",
+      "version": "1.0.0",
+      "description": "根据提交和变更记录撰写面向用户的版本说明，标明兼容性影响与升级步骤。",
+      "author": {
+        "name": "SomniaGraph"
+      },
+      "category": "development",
+      "source": "./plugins/release-notes",
+      "logo": {
+        "plugin": "./assets/icon.png"
+      }
+    },
+    {
+      "name": "repro-brief",
+      "version": "1.0.0",
+      "description": "将报错、日志和操作记录整理为可复现的问题报告，区分已验证事实和待确认线索。",
+      "author": {
+        "name": "SomniaGraph"
+      },
+      "category": "development",
+      "source": "./plugins/repro-brief",
+      "logo": {
+        "plugin": "./assets/icon.png"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "version": "1.1.1",
+      "description": "Anthropic 出品的前端设计技能，帮助确定视觉方向、排版和交互细节。",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design",
+        "sha": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5"
+      },
+      "logo": {
+        "marketplace": "./logos/frontend-design.png"
+      }
+    }
+  ]
+}

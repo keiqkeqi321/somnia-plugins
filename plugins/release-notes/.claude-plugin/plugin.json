@@ -1,0 +1,8 @@
+{
+  "name": "release-notes",
+  "version": "1.0.0",
+  "description": "根据提交和变更记录撰写面向用户的版本说明，标明兼容性影响与升级步骤。",
+  "author": {
+    "name": "SomniaGraph"
+  }
+}
