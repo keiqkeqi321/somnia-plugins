@@ -10,6 +10,28 @@
 | [repro-brief](plugins/repro-brief/skills/repro-brief/SKILL.md) | 官方 | 整理复现步骤、证据与排查线索 |
 | [frontend-design](https://github.com/anthropics/claude-plugins-official/tree/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5/plugins/frontend-design) | Anthropic | 规划界面视觉方向与交互细节 |
 
+下列插件收录自 [SomniaGraphCommunityplugins](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins)，
+源文件与宿主适配说明在各自的 `SOURCE.md`，实现来自 [ZCode](https://github.com/zai-org/ZCode) 官方市场同名插件。
+
+| 插件 | 来源 | 用途 |
+| --- | --- | --- |
+| [pdf](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/pdf) | Z.ai | PDF 制作：报告、简历、海报、封面的排版与渲染输出，以及既有 PDF 的提取、合并、拆分与表单填写 |
+| [documents](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/documents) | Z.ai | Word（DOCX）文档的制作、编辑、排版、审阅与批注 |
+| [spreadsheets](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/spreadsheets) | Z.ai | Excel（XLSX）电子表格的制作、编辑、分析与图表 |
+| [presentations](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/presentations) | Z.ai | PowerPoint（PPTX）演示文稿的制作、编辑与排版 |
+| [github](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/github) | Z.ai | 基于 GitHub CLI 的工作流：提交、PR、Issue、Release、Actions、仓库与 Codespaces |
+| [gitlab](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/gitlab) | Z.ai | 基于 GitLab CLI 的工作流：Merge Request、Issue、CI/CD、仓库、Release 与 API |
+| [alibaba-cloud-cli](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/alibaba-cloud-cli) | Z.ai | 阿里云 CLI 工作流：凭证与 profile 配置，并安全执行云资源查询和操作 |
+| [lark-cli](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/lark-cli) | Z.ai | 飞书 / Lark CLI 工作流：文档、表格、多维表格、日历、消息等资源 |
+| [cloudbase-skills](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/cloudbase-skills) | 腾讯云 CloudBase | CloudBase 开发技能与 MCP 集成，覆盖 Web、小程序、数据库、云函数、云托管、存储与 AI 项目 |
+| [obsidian](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/obsidian) | Z.ai | Obsidian 笔记写作：Bases、JSON Canvas、Excalidraw 与 Mermaid 图表，以及 Obsidian CLI 的准备与使用 |
+| [unity](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/unity) | Z.ai | Unity 场景搭建、物体与资源编辑、C# 脚本编写，以及游戏原型的运行与调试 |
+| [godot](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/godot) | ZCode | 使用官方 Godot CLI 开发游戏，并在原版桌面编辑器中查看每轮场景与运行效果 |
+| [unreal-engine](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/unreal-engine) | Z.ai | 连接本机 Unreal Editor，读写场景对象、蓝图、材质等编辑器状态，并扩展 UE 工具集 |
+| [blender](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/blender) | Z.ai | 使用官方 Blender CLI，逐轮打开界面建模，实际看图后调整同一项目 |
+| [hyper3d-rodin](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/hyper3d-rodin) | Deemos | 用 Hyper3D Rodin 把文字或参考图片生成 3D 模型，拆分模型部件并下载到项目 |
+| [zcode-generation](https://github.com/keiqkeqi321/SomniaGraphCommunityplugins/tree/main/plugins/zcode-generation) | SomniaGraph | 通过 ZCode 登录使用 Seedream 生图、Seedance 生视频和 Hyper3D 生成 3D 模型；安装前请阅读该插件 README 的「使用风险」 |
+
 ## 维护目录
 
 - 官方插件放在 `plugins/<name>/`，包含 `.claude-plugin/plugin.json` 和实际组件。用 `"./plugins/<name>"` 引用。发布时同步更新两份版本号。
